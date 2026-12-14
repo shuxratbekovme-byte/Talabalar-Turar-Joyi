@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qo'qon Universiteti - Talabalar Turar Joyi</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Qo'qon Universiteti TTJ</div>
+        <nav>
+            <ul>
+                <li><a href="#sharoitlar">Sharoitlar</a></li>
+                <li><a href="#xonalar">Xonalar</a></li>
+                <li><a href="#qoidalar">Qoidalar</a></li>
+                <li><a href="#ariza">Ariza topshirish</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-badge">Kokand University</div>
+        <h1>Talabalar Uchun Qulay va Xavfsiz Turar Joy</h1>
+        <p>Qo'qon Universiteti talabalarining sifatli ta'lim olishi va maroqli hordiq chiqarishi uchun barcha zamonaviy sharoitlarga ega turar joy.</p>
+        <a href="#ariza" class="btn">Joy band qilish</a>
+    </div>
+
+    <section id="sharoitlar">
+        <h2 class="section-title">Yaratilgan Sharoitlar</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Bepul Wi-Fi</h3>
+                <p>Barcha qavatlarda yuqori tezlikdagi cheksiz internet tarmog'i mavjud.</p>
+            </div>
+            <div class="card">
+                <h3>O'quv Zali</h3>
+                <p>Dars tayyorlash va kitob o'qish uchun 24/7 ishlaydigan tinch kutubxona.</p>
+            </div>
+            <div class="card">
+                <h3>Zamonaviy Oshxona</h3>
+                <p>Har bir qavatda muzlatgich, mikroto'lqinli pech va elektr plitalar bilan jihozlangan oshxona.</p>
+            </div>
+            <div class="card">
+                <h3>24/7 Xavfsizlik</h3>
+                <p>Doimiy videokuzatuv va qo'riqlash xizmati orqali talabalar xavfsizligi ta'minlangan.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="xonalar">
+        <h2 class="section-title">Xona Turlari va Narxlar</h2>
+        <div class="grid">
+            <div class="card room-card">
+                <div class="room-img room-img-2">2 Kishilik Xona</div>
+                <h3>2 Kishilik Xona</h3>
+                <p>Ikki talaba uchun mo'ljallangan, alohida yuvinish xonasi va ish stoliga ega keng xona.</p>
+                <div class="price">600,000 so'm / oy</div>
+            </div>
+            <div class="card room-card">
+                <div class="room-img room-img-3">3 Kishilik Xona</div>
+                <h3>3 Kishilik Xona</h3>
+                <p>Uch talaba uchun qulay yotoqlar, kiyim javonlari va yorug' derazali shinam xona.</p>
+                <div class="price">450,000 so'm / oy</div>
+            </div>
+            <div class="card room-card">
+                <div class="room-img room-img-4">4 Kishilik Xona</div>
+                <h3>4 Kishilik Xona</h3>
+                <p>To'rt talaba uchun mo'ljallangan, barcha zarur mebellar bilan ta'minlangan hamyonbop xona.</p>
+                <div class="price">350,000 so'm / oy</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="qoidalar">
+        <h2 class="section-title">Ichki Tartib Qoidalari</h2>
+        <div class="rules-list">
+            <ul>
+                <li>Turar joyga kirish-chiqish vaqti soat 06:00 dan 23:00 gacha belgilangan.</li>
+                <li>Xonalarda va umumiy foydalanish joylarida tozalik hamda tartibga qat'iy rioya qilish shart.</li>
+                <li>Soat 22:00 dan keyin shovqin solish va boshqa talabalarga xalaqit berish taqiqlanadi.</li>
+                <li>Elektr jihozlaridan xavfsizlik qoidalariga amal qilgan holda foydalanish talab etiladi.</li>
+                <li>Mehmonlarni faqat ma'muriyat ruxsati bilan maxsus kutish zalida qabul qilish mumkin.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="ariza">
+        <h2 class="section-title">Joy Band Qilish Uchun Ariza</h2>
+        <div class="contact-form">
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="ism">F.I.SH.</label>
+                    <input type="text" id="ism" name="ism" placeholder="Ismingiz va familiyangizni kiriting" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefon">Telefon raqam</label>
+                    <input type="tel" id="telefon" name="telefon" placeholder="+998 90 123 45 67" required>
+                </div>
+                <div class="form-group">
+                    <label for="fakultet">Fakultet va Kurs</label>
+                    <input type="text" id="fakultet" name="fakultet" placeholder="Masalan: Xalqaro turizm, 2-kurs" required>
+                </div>
+                <div class="form-group">
+                    <label for="xona">Xona turini tanlang</label>
+                    <select id="xona" name="xona">
+                        <option value="2">2 kishilik xona</option>
+                        <option value="3">3 kishilik xona</option>
+                        <option value="4">4 kishilik xona</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="btn btn-full">Ariza yuborish</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>Manzil: Andijon shahri, Go'rgaz ko'chasi, Qo'qon Universiteti Andijon Filiali | Telefon: +998 20 222 02 22</p>
+        <p>&copy; 2026 Qo'qon Universiteti. Barcha huquqlar himoyalangan.</p>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
